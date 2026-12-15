@@ -1,0 +1,204 @@
+:root {
+  /* ========================================
+       BRAND COLORS
+    ======================================== */
+
+  --color-brand-primary: #762bff;
+  --color-brand-primary-light: #9b5cff;
+  --color-brand-primary-dark: #4b16c9;
+
+  /* ========================================
+       BACKGROUND COLORS
+    ======================================== */
+
+  --color-background-primary: #080817;
+  --color-background-secondary: #0d0b20;
+  --color-background-card: #15112d;
+
+  /* ========================================
+       TEXT COLORS
+    ======================================== */
+
+  --color-text-primary: #f5f3ff;
+  --color-text-secondary: #c4bedd;
+  --color-text-muted: #8b84a8;
+
+  /* ========================================
+       ACCENT & BORDER COLORS
+    ======================================== */
+
+  --color-accent-success: #00d68f;
+  --color-border-default: rgba(155, 92, 255, 0.2);
+
+  /* ========================================
+       GRADIENTS
+    ======================================== */
+
+  --gradient-brand-primary: linear-gradient(
+    135deg,
+    var(--color-brand-primary),
+    var(--color-brand-primary-dark)
+  );
+
+  --gradient-background-primary: linear-gradient(
+    135deg,
+    var(--color-background-primary),
+    #100b29
+  );
+
+  /* ========================================
+       SHADOWS
+    ======================================== */
+
+  --shadow-brand-primary: 0 0 30px rgba(118, 43, 255, 0.25);
+}
+
+/* ========================================
+   CSS RESET
+======================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   DESIGN TOKENS
+======================================== */
+
+:root {
+  /* Brand Colors */
+  --color-brand-primary: #762bff;
+  --color-brand-primary-light: #9b5cff;
+  --color-brand-primary-dark: #4b16c9;
+
+  /* Background Colors */
+  --color-background-primary: #080817;
+  --color-background-secondary: #0d0b20;
+  --color-background-card: #15112d;
+
+  /* Text Colors */
+  --color-text-primary: #f5f3ff;
+  --color-text-secondary: #c4bedd;
+  --color-text-muted: #8b84a8;
+
+  /* Accent & Border Colors */
+  --color-accent-success: #00d68f;
+  --color-border-default: rgba(155, 92, 255, 0.2);
+
+  /* Gradients */
+  --gradient-brand-primary: linear-gradient(
+    135deg,
+    var(--color-brand-primary),
+    var(--color-brand-primary-dark)
+  );
+
+  --gradient-background-primary: linear-gradient(
+    135deg,
+    var(--color-background-primary),
+    #100b29
+  );
+
+  /* Shadows */
+  --shadow-brand-primary: 0 0 30px rgba(118, 43, 255, 0.25);
+
+  /* Typography */
+  --font-family-primary: "DM Sans", sans-serif;
+  --font-family-heading: "Space Grotesk", sans-serif;
+
+  /* Font Sizes */
+  --font-size-small: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-large: 1.125rem;
+
+  --font-size-heading-sm: 1.5rem;
+  --font-size-heading-md: 2.5rem;
+  --font-size-heading-lg: 4rem;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 5rem;
+
+  /* Border Radius */
+  --radius-small: 8px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container-width: 1160px;
+  --section-spacing: 100px;
+}
+
+/* ========================================
+   GLOBAL ELEMENT STYLES
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  min-width: 320px;
+  background: var(--color-background-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+::selection {
+  background: var(--color-brand-primary);
+  color: white;
+}
+
+/* ========================================
+   REUSABLE LAYOUT
+======================================== */
+
+.container {
+  width: min(var(--container-width), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: var(--section-spacing);
+}
+
+.gradient-text {
+  background: var(--gradient-brand-primary);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
